@@ -75,7 +75,7 @@
 <rect x="36" y="660" width="808" height="220" fill="#101312" rx="5" stroke="#3c4437"/>
 <rect x="37" y="661" width="806" height="218" fill="url(#field-wash)" rx="4"/>
 <text x="58" y="688" fill="#b5b6a3" font-family="monospace" font-size="13" letter-spacing="1">CONTRIBUTIONS / WEEK</text>
-<text x="822" y="688" fill="#b5b6a3" font-family="monospace" font-size="13" text-anchor="end">NOV 2025 — NOV 2026</text>
+<text x="822" y="688" fill="#b5b6a3" font-family="monospace" font-size="13" text-anchor="end">NOV 2025 — DEC 2026</text>
 <path d="M84 833.0H822" fill="none" stroke="#3c4437" stroke-width="0.8" stroke-dasharray="2 6"/>
 <text x="72" y="837.0" fill="#b5b6a3" font-family="monospace" font-size="12" text-anchor="end">0</text>
 <path d="M84 778.0H822" fill="none" stroke="#3c4437" stroke-width="0.8" stroke-dasharray="2 6"/>
@@ -161,6 +161,6 @@
 <text x="36" y="1480" fill="#ffb35c" font-family="monospace" font-size="15" >TOOLS /</text>
 <text x="156" y="1480" fill="#ece6d5" font-family="monospace" font-size="17" >Git · GitHub · Linux</text>
 <path d="M36 1510H844" fill="none" stroke="#3c4437" stroke-width="1" />
-<text x="36" y="1538" fill="#b5b6a3" font-family="monospace" font-size="13" >SYNC / 2026-11-30 17:18 UTC</text>
+<text x="36" y="1538" fill="#b5b6a3" font-family="monospace" font-size="13" >SYNC / 2026-12-02 00:11 UTC</text>
 <text x="844" y="1538" fill="#ffb35c" font-family="monospace" font-size="16" text-anchor="end">El Psy Kongroo.</text>
 </g></svg>
