@@ -88,9 +88,9 @@ can also include pull requests, issues, and other GitHub activity.
 
 Most recently pushed public, non-fork projects (excluding profile repositories):
 
+- [`simple_push_swap_tester`](https://github.com/yubinex/simple_push_swap_tester) — Public experiment.
 - [`snippetbox`](https://github.com/yubinex/snippetbox) — A snippet-sharing web application built while following Let&#x27;s Go by Alex Edwards.
 - [`omarchy-news`](https://github.com/yubinex/omarchy-news) — Official Omarchy release notes in your desktop bar — see what changed before and after updating.
-- [`yubinex-web`](https://github.com/yubinex/yubinex-web) — My personal website, reimagined as a laboratory archive. Profile, projects, and interests—one lab file at a time.
 
 ### `04 / LAB EQUIPMENT`
 
@@ -109,7 +109,7 @@ TOOLS / ENVIRONMENT
 Git · GitHub · Linux
 ```
 
-<samp>SYNC / 2026-12-07 17:26 UTC</samp>
+<samp>SYNC / 2026-12-08 17:01 UTC</samp>
 
 <samp>END OF RECORD / El Psy Kongroo.</samp>
 

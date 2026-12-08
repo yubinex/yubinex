@@ -123,18 +123,17 @@
 <text x="84" y="909" fill="#ffb35c" font-family="monospace" font-size="18" letter-spacing="1">CURRENT EXPERIMENTS</text>
 <path d="M36 927H844" fill="none" stroke="#3c4437" stroke-width="1" />
 <text x="36" y="955" fill="#b5b6a3" font-family="monospace" font-size="15" >Most recently pushed public projects. Lab notebooks, not finished answers.</text>
-<text x="36" y="998" fill="#ece6d5" font-family="monospace" font-size="20" font-weight="700">snippetbox</text>
-<text x="844" y="998" fill="#ffb35c" font-family="monospace" font-size="14" text-anchor="end">CSS</text>
-<text x="36" y="1025" fill="#b5b6a3" font-family="monospace" font-size="16" >A snippet-sharing web application built while following Let&#x27;s Go by Alex</text>
-<text x="36" y="1046" fill="#b5b6a3" font-family="monospace" font-size="16" >Edwards.</text>
-<text x="36" y="1086" fill="#ece6d5" font-family="monospace" font-size="20" font-weight="700">omarchy-news</text>
-<text x="844" y="1086" fill="#ffb35c" font-family="monospace" font-size="14" text-anchor="end">QML</text>
-<text x="36" y="1113" fill="#b5b6a3" font-family="monospace" font-size="16" >Official Omarchy release notes in your desktop bar — see what changed before</text>
-<text x="36" y="1134" fill="#b5b6a3" font-family="monospace" font-size="16" >and after updating.</text>
-<text x="36" y="1174" fill="#ece6d5" font-family="monospace" font-size="20" font-weight="700">yubinex-web</text>
-<text x="844" y="1174" fill="#ffb35c" font-family="monospace" font-size="14" text-anchor="end">JavaScript</text>
-<text x="36" y="1201" fill="#b5b6a3" font-family="monospace" font-size="16" >My personal website, reimagined as a laboratory archive. Profile, projects,</text>
-<text x="36" y="1222" fill="#b5b6a3" font-family="monospace" font-size="16" >and interests—one lab file at a time.</text>
+<text x="36" y="998" fill="#ece6d5" font-family="monospace" font-size="20" font-weight="700">simple_push_swap_tester</text>
+<text x="844" y="998" fill="#ffb35c" font-family="monospace" font-size="14" text-anchor="end">Shell</text>
+<text x="36" y="1025" fill="#b5b6a3" font-family="monospace" font-size="16" >Public experiment.</text>
+<text x="36" y="1086" fill="#ece6d5" font-family="monospace" font-size="20" font-weight="700">snippetbox</text>
+<text x="844" y="1086" fill="#ffb35c" font-family="monospace" font-size="14" text-anchor="end">CSS</text>
+<text x="36" y="1113" fill="#b5b6a3" font-family="monospace" font-size="16" >A snippet-sharing web application built while following Let&#x27;s Go by Alex</text>
+<text x="36" y="1134" fill="#b5b6a3" font-family="monospace" font-size="16" >Edwards.</text>
+<text x="36" y="1174" fill="#ece6d5" font-family="monospace" font-size="20" font-weight="700">omarchy-news</text>
+<text x="844" y="1174" fill="#ffb35c" font-family="monospace" font-size="14" text-anchor="end">QML</text>
+<text x="36" y="1201" fill="#b5b6a3" font-family="monospace" font-size="16" >Official Omarchy release notes in your desktop bar — see what changed before</text>
+<text x="36" y="1222" fill="#b5b6a3" font-family="monospace" font-size="16" >and after updating.</text>
 <rect x="36" y="1277" width="34" height="30" fill="#ffb35c" />
 <text x="53" y="1298" fill="#101312" font-family="monospace" font-size="16" text-anchor="middle" font-weight="700">04</text>
 <text x="84" y="1300" fill="#ffb35c" font-family="monospace" font-size="18" letter-spacing="1">LAB EQUIPMENT</text>
@@ -161,6 +160,6 @@
 <text x="36" y="1480" fill="#ffb35c" font-family="monospace" font-size="15" >TOOLS /</text>
 <text x="156" y="1480" fill="#ece6d5" font-family="monospace" font-size="17" >Git · GitHub · Linux</text>
 <path d="M36 1510H844" fill="none" stroke="#3c4437" stroke-width="1" />
-<text x="36" y="1538" fill="#b5b6a3" font-family="monospace" font-size="13" >SYNC / 2026-12-07 17:26 UTC</text>
+<text x="36" y="1538" fill="#b5b6a3" font-family="monospace" font-size="13" >SYNC / 2026-12-08 17:01 UTC</text>
 <text x="844" y="1538" fill="#ffb35c" font-family="monospace" font-size="16" text-anchor="end">El Psy Kongroo.</text>
 </g></svg>
