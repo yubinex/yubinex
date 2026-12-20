@@ -59,7 +59,7 @@
 <text x="36" y="494" fill="#626650" font-family="monospace" font-size="14" >PUBLIC REPOS</text>
 <text x="246" y="466" fill="#292e24" font-family="monospace" font-size="36" >14</text>
 <text x="246" y="494" fill="#626650" font-family="monospace" font-size="14" >REPO STARS</text>
-<text x="456" y="466" fill="#292e24" font-family="monospace" font-size="36" >9</text>
+<text x="456" y="466" fill="#292e24" font-family="monospace" font-size="36" >8</text>
 <text x="456" y="494" fill="#626650" font-family="monospace" font-size="14" >FOLLOWERS</text>
 <text x="666" y="466" fill="#292e24" font-family="monospace" font-size="36" >557</text>
 <text x="666" y="494" fill="#626650" font-family="monospace" font-size="14" >CONTRIBUTIONS</text>
@@ -83,37 +83,37 @@
 <path d="M84 723.0H822" fill="none" stroke="#c3bca5" stroke-width="0.8" stroke-dasharray="2 6"/>
 <text x="72" y="727.0" fill="#626650" font-family="monospace" font-size="12" text-anchor="end">80</text>
 <path d="M92 833H822" fill="none" stroke="#626650" stroke-width="0.8" opacity=".45"/>
-<path d="M215.96 833C215.96 829.29 195.30 826.81 195.30 824.75 M215.96 833C215.96 830.52 209.08 828.88 209.08 827.50 M277.94 833C277.94 829.91 250.40 827.84 250.40 826.12 M339.92 833C339.92 789.69 346.81 760.81 346.81 736.75 M339.92 833C339.92 790.92 360.58 762.88 360.58 739.50 M401.91 833C401.91 830.52 374.36 828.88 374.36 827.50 M401.91 833C401.91 820.62 388.13 812.38 388.13 805.50 M401.91 833C401.91 815.06 401.91 803.09 401.91 793.12 M401.91 833C401.91 825.58 415.68 820.62 415.68 816.50 M401.91 833C401.91 832.38 429.45 831.97 429.45 831.62 M463.89 833C463.89 831.14 443.23 829.91 443.23 828.88 M463.89 833C463.89 829.29 457.00 826.81 457.00 824.75 M463.89 833C463.89 825.58 470.77 820.62 470.77 816.50 M463.89 833C463.89 831.76 484.55 830.94 484.55 830.25 M518.98 833C518.98 832.38 498.32 831.97 498.32 831.62 M518.98 833C518.98 825.58 512.09 820.62 512.09 816.50 M518.98 833C518.98 825.58 525.87 820.62 525.87 816.50 M518.98 833C518.98 830.52 539.64 828.88 539.64 827.50 M580.96 833C580.96 808.25 608.51 791.75 608.51 778.00 M642.94 833C642.94 822.48 622.28 815.47 622.28 809.62 M642.94 833C642.94 820.62 636.06 812.38 636.06 805.50 M642.94 833C642.94 810.11 649.83 794.84 649.83 782.12 M642.94 833C642.94 806.39 663.60 788.66 663.60 773.88 M698.04 833C698.04 811.34 677.38 796.91 677.38 784.88 M698.04 833C698.04 830.52 691.15 828.88 691.15 827.50 M698.04 833C698.04 814.44 704.92 802.06 704.92 791.75 M698.04 833C698.04 814.44 718.70 802.06 718.70 791.75 M760.02 833C760.02 815.06 732.47 803.09 732.47 793.12 M808.23 833C808.23 832.38 815.11 831.97 815.11 831.62" fill="none" stroke="#944309" stroke-width="1.1" id="worldline-branches" opacity=".65"/>
-<circle cx="112.66" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
-<circle cx="160.87" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
-<text x="160.8679245283019" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">JAN</text>
-<circle cx="215.96" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
-<text x="215.96226415094338" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">FEB</text>
-<circle cx="277.94" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
-<text x="277.9433962264151" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">MAR</text>
-<circle cx="339.92" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
-<text x="339.92452830188677" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">APR</text>
-<circle cx="401.91" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
-<text x="401.90566037735846" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">MAY</text>
-<circle cx="463.89" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
-<text x="463.8867924528302" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">JUN</text>
-<circle cx="518.98" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
-<text x="518.9811320754717" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">JUL</text>
-<circle cx="580.96" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
-<text x="580.9622641509434" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">AUG</text>
-<circle cx="642.94" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
-<text x="642.9433962264151" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">SEP</text>
-<circle cx="698.04" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
-<text x="698.0377358490566" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">OCT</text>
-<circle cx="760.02" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
-<text x="760.0188679245283" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">NOV</text>
-<circle cx="808.23" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
-<text x="808.2264150943397" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">DEC</text>
-<path d="M197.10 824.75a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M210.88 827.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M252.20 826.12a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M348.61 736.75a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M362.38 739.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M376.16 827.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M389.93 805.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M403.71 793.12a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M417.48 816.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M431.25 831.62a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M445.03 828.88a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M458.80 824.75a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M472.57 816.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M486.35 830.25a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M500.12 831.62a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M513.89 816.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M527.67 816.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M541.44 827.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M610.31 778.00a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M624.08 809.62a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M637.86 805.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M651.63 782.12a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M665.40 773.88a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M679.18 784.88a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M692.95 827.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M706.72 791.75a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M720.50 791.75a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M734.27 793.12a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M816.91 831.62a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0" fill="none" stroke="#944309" stroke-width="0.8" id="weekly-endpoints"/>
-<path d="M339.92 833C339.92 789.69 346.81 760.81 346.81 736.75" fill="none" stroke="#944309" stroke-width="7" opacity=".06"/>
-<path d="M339.92 833C339.92 789.69 346.81 760.81 346.81 736.75" fill="none" stroke="#944309" stroke-width="1.9" id="peak-week"/>
-<circle cx="346.81" cy="736.75" r="4" fill="#f4efdf" stroke="#944309" stroke-width="1.2"/>
-<text x="356.811320754717" y="728.75" fill="#944309" font-family="monospace" font-size="12" >70</text>
+<path d="M202.19 833C202.19 829.29 181.53 826.81 181.53 824.75 M202.19 833C202.19 830.52 195.30 828.88 195.30 827.50 M264.17 833C264.17 829.91 236.62 827.84 236.62 826.12 M326.15 833C326.15 789.69 333.04 760.81 333.04 736.75 M326.15 833C326.15 790.92 346.81 762.88 346.81 739.50 M388.13 833C388.13 830.52 360.58 828.88 360.58 827.50 M388.13 833C388.13 820.62 374.36 812.38 374.36 805.50 M388.13 833C388.13 815.06 388.13 803.09 388.13 793.12 M388.13 833C388.13 825.58 401.91 820.62 401.91 816.50 M388.13 833C388.13 832.38 415.68 831.97 415.68 831.62 M450.11 833C450.11 831.14 429.45 829.91 429.45 828.88 M450.11 833C450.11 829.29 443.23 826.81 443.23 824.75 M450.11 833C450.11 825.58 457.00 820.62 457.00 816.50 M450.11 833C450.11 831.76 470.77 830.94 470.77 830.25 M505.21 833C505.21 832.38 484.55 831.97 484.55 831.62 M505.21 833C505.21 825.58 498.32 820.62 498.32 816.50 M505.21 833C505.21 825.58 512.09 820.62 512.09 816.50 M505.21 833C505.21 830.52 525.87 828.88 525.87 827.50 M567.19 833C567.19 808.25 594.74 791.75 594.74 778.00 M629.17 833C629.17 822.48 608.51 815.47 608.51 809.62 M629.17 833C629.17 820.62 622.28 812.38 622.28 805.50 M629.17 833C629.17 810.11 636.06 794.84 636.06 782.12 M629.17 833C629.17 806.39 649.83 788.66 649.83 773.88 M684.26 833C684.26 811.34 663.60 796.91 663.60 784.88 M684.26 833C684.26 830.52 677.38 828.88 677.38 827.50 M684.26 833C684.26 814.44 691.15 802.06 691.15 791.75 M684.26 833C684.26 814.44 704.92 802.06 704.92 791.75 M746.25 833C746.25 815.06 718.70 803.09 718.70 793.12 M801.34 833C801.34 832.38 801.34 831.97 801.34 831.62" fill="none" stroke="#944309" stroke-width="1.1" id="worldline-branches" opacity=".65"/>
+<circle cx="105.77" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
+<circle cx="147.09" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
+<text x="147.0943396226415" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">JAN</text>
+<circle cx="202.19" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
+<text x="202.18867924528303" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">FEB</text>
+<circle cx="264.17" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
+<text x="264.1698113207547" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">MAR</text>
+<circle cx="326.15" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
+<text x="326.1509433962264" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">APR</text>
+<circle cx="388.13" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
+<text x="388.13207547169816" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">MAY</text>
+<circle cx="450.11" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
+<text x="450.1132075471698" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">JUN</text>
+<circle cx="505.21" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
+<text x="505.20754716981133" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">JUL</text>
+<circle cx="567.19" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
+<text x="567.1886792452831" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">AUG</text>
+<circle cx="629.17" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
+<text x="629.1698113207547" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">SEP</text>
+<circle cx="684.26" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
+<text x="684.2641509433962" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">OCT</text>
+<circle cx="746.25" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
+<text x="746.2452830188679" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">NOV</text>
+<circle cx="801.34" cy="833" r="2.5" fill="#f4efdf" stroke="#626650" stroke-width=".8"/>
+<text x="801.3396226415094" y="860" fill="#626650" font-family="monospace" font-size="12" text-anchor="middle">DEC</text>
+<path d="M183.33 824.75a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M197.10 827.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M238.42 826.12a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M334.84 736.75a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M348.61 739.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M362.38 827.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M376.16 805.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M389.93 793.12a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M403.71 816.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M417.48 831.62a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M431.25 828.88a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M445.03 824.75a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M458.80 816.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M472.57 830.25a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M486.35 831.62a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M500.12 816.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M513.89 816.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M527.67 827.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M596.54 778.00a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M610.31 809.62a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M624.08 805.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M637.86 782.12a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M651.63 773.88a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M665.40 784.88a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M679.18 827.50a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M692.95 791.75a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M706.72 791.75a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M720.50 793.12a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0 M803.14 831.62a1.8 1.8 0 1 0 -3.6 0a1.8 1.8 0 1 0 3.6 0" fill="none" stroke="#944309" stroke-width="0.8" id="weekly-endpoints"/>
+<path d="M326.15 833C326.15 789.69 333.04 760.81 333.04 736.75" fill="none" stroke="#944309" stroke-width="7" opacity=".06"/>
+<path d="M326.15 833C326.15 789.69 333.04 760.81 333.04 736.75" fill="none" stroke="#944309" stroke-width="1.9" id="peak-week"/>
+<circle cx="333.04" cy="736.75" r="4" fill="#f4efdf" stroke="#944309" stroke-width="1.2"/>
+<text x="343.0377358490566" y="728.75" fill="#944309" font-family="monospace" font-size="12" >70</text>
 </g>
 <text x="36" y="911" fill="#292e24" font-family="monospace" font-size="17" >ACTIVITY / 557 contributions · 85 active days</text>
 <text x="36" y="939" fill="#626650" font-family="monospace" font-size="15" >Each branch = one week · height = contributions · peak 70/week</text>
@@ -160,6 +160,6 @@
 <text x="36" y="1480" fill="#944309" font-family="monospace" font-size="15" >TOOLS /</text>
 <text x="156" y="1480" fill="#292e24" font-family="monospace" font-size="17" >Git · GitHub · Linux</text>
 <path d="M36 1510H844" fill="none" stroke="#c3bca5" stroke-width="1" />
-<text x="36" y="1538" fill="#626650" font-family="monospace" font-size="13" >SYNC / 2026-12-19 10:56 UTC</text>
+<text x="36" y="1538" fill="#626650" font-family="monospace" font-size="13" >SYNC / 2026-12-20 11:01 UTC</text>
 <text x="844" y="1538" fill="#944309" font-family="monospace" font-size="16" text-anchor="end">El Psy Kongroo.</text>
 </g></svg>
